@@ -1,0 +1,1 @@
+It's difficult to place __governance__ on its own page since it seems like the other two, [curation]() and [dispute resolution]() are subsets of this overall topic. However, it may be more accurate to say that rather they both _rely_ on a good governance system within a decentralized network. 
