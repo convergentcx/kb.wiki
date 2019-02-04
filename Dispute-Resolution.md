@@ -5,6 +5,8 @@ which seems inspired by and influenced by the Augur dispute mechanism.
 
 ## Augur Reporting
 
+Source: [Augur Whitepaper](https://github.com/AugurProject/whitepaper/blob/master/english/whitepaper.pdf)
+
 One of the first proposals for decentralized dispute resolution was Augur's reporting mechanism.
 
 In Augur's reporting mechanism, Reporters who own the REP token participate in the actions of `reporting` and `disputes`. Reporters who are consistently reporting in alignment with consensus are financially rewarded, while the ones who deviate from consensus are financially penalized.
